@@ -1,0 +1,33 @@
+{
+  "name": "swiggyreact",
+  "version": "1.0.0",
+  "description": "This is namaste React",
+  "scripts": {
+    "start": "parcel index.html",
+    "test": "jest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ragib04/REACT.git"
+  },
+  "keywords": [
+    "React",
+    "Namaste",
+    "React"
+  ],
+  "author": "Ragib",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/ragib04/REACT/issues"
+  },
+  "homepage": "https://github.com/ragib04/REACT#readme",
+  "devDependencies": {
+    "parcel": "^2.15.4"
+  },
+  "dependencies": {
+    "formik": "^2.4.6",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1",
+    "react-router-dom": "^6.4.1"
+  }
+}
